@@ -1,0 +1,71 @@
+
+<html>
+    <head>
+        <style>
+            body
+            {
+                 background:orangered;
+            }
+        #login
+        {
+          min-height:300px;
+           width:500px;
+           background:white;
+           margin:140px auto;
+           border-radius:10px;
+           padding:50px;
+           box-sizing:border-box;
+           transition:all .5s;
+        }
+        #h
+        {
+             font-size:30px;
+             text-align:center;
+             font-family:Arial;
+             
+        }
+        .t
+        {
+            height:50px;
+            width:400px;
+            border:none;
+            background:whitesmoke;
+            padding-left:50px;
+            box-sizing:border-box;
+            color:navy;
+            margin-bottom:15px;
+        }
+        ::placeholder
+        {
+            color:red;
+        }
+        .btn
+        {
+            height:50px;
+            width:100%;
+            background:orangered;
+            border:none;
+            border-radius:5px;
+            color:white;
+        }
+        #login:hover
+        {
+            background:orange;
+            color:white;
+            transition:all .5s;
+        }
+
+        </style>
+    </head>
+    <body>
+        <div id="login">
+            <div id="h">Login<b style="color:orangered">form</b></div>
+            userid:<br/>
+            <input class="t" type="text" placeholder="Userid.."/><br/>
+            password:<br/>
+            <input class="t"type="password" placeholder="Password"/><br/>
+            <br/>
+            <button class=".btn">Login</button>
+        </div>
+    </body>
+</html>
